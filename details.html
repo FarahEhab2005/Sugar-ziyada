@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>سكر زيادة | التفاصيل والطلب</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <a href="index.html">الرئيسية</a>
+            <a href="menu.html">قائمة الطعام</a>
+            <a href="details.html">التفاصيل والطلب</a>
+            <a href="contact.html">تواصل معنا</a>
+        </nav>
+    </header>
+
+    <section>
+        <h1>تفاصيل الأصناف</h1>
+
+        <div class="products">
+
+            <div class="card">
+                <img src="images/kunafa.jpeg" alt="كنافة نابلسية">
+                <h3>كنافة نابلسية</h3>
+                <p>كنافة بالجبنة العكاوية، تقدم ساخنة مع القطر والفستق الحلبي.</p>
+                <p class="price">18 شيكل</p>
+                <label>الكمية:</label>
+                <input type="number" class="qty" min="0" value="0" data-name="كنافة نابلسية" data-price="18">
+            </div>
+
+            <div class="card">
+                <img src="images/baklava.jpeg" alt="بقلاوة مشكلة">
+                <h3>بقلاوة مشكلة</h3>
+                <p>تشكيلة بقلاوة بالفستق والكاجو، مقرمشة وخفيفة.</p>
+                <p class="price">25 شيكل</p>
+                <label>الكمية:</label>
+                <input type="number" class="qty" min="0" value="0" data-name="بقلاوة مشكلة" data-price="25">
+            </div>
+
+            <div class="card">
+                <img src="images/qatayef.jpeg" alt="قطايف عصافيري">
+                <h3>قطايف عصافيري</h3>
+                <p>قطايف محشوة بالقشطة، تقدم مع القطر والفستق.</p>
+                <p class="price">12 شيكل</p>
+                <label>الكمية:</label>
+                <input type="number" class="qty" min="0" value="0" data-name="قطايف عصافيري" data-price="12">
+            </div>
+
+            <div class="card">
+                <img src="images/cheesecake.jpeg" alt="تشيز كيك فراولة">
+                <h3>تشيز كيك فراولة</h3>
+                <p>تشيز كيك كريمي مع صوص الفراولة الطبيعي.</p>
+                <p class="price">15 شيكل</p>
+                <label>الكمية:</label>
+                <input type="number" class="qty" min="0" value="0" data-name="تشيز كيك فراولة" data-price="15">
+            </div>
+
+            <div class="card">
+                <img src="images/chocolate-cake.jpeg" alt="كيكة شوكولاتة">
+                <h3>كيكة شوكولاتة</h3>
+                <p>كيكة شوكولاتة غنية، مناسبة للمناسبات وأعياد الميلاد.</p>
+                <p class="price">40 شيكل</p>
+                <label>الكمية:</label>
+                <input type="number" class="qty" min="0" value="0" data-name="كيكة شوكولاتة" data-price="40">
+            </div>
+
+            <div class="card">
+                <img src="images/tiramisu.jpeg" alt="تيراميسو">
+                <h3>تيراميسو</h3>
+                <p>حلوى إيطالية بالقهوة والكريمة، خفيفة ولذيذة.</p>
+                <p class="price">15 شيكل</p>
+                <label>الكمية:</label>
+                <input type="number" class="qty" min="0" value="0" data-name="تيراميسو" data-price="15">
+            </div>
+
+            <div class="card">
+                <img src="images/icecream.jpeg" alt="بوظة عربية">
+                <h3>بوظة عربية</h3>
+                <p>بوظة بالمستكة والفستق الحلبي على الطريقة الشامية.</p>
+                <p class="price">14 شيكل</p>
+                <label>الكمية:</label>
+                <input type="number" class="qty" min="0" value="0" data-name="بوظة عربية" data-price="14">
+            </div>
+
+            <div class="card">
+                <img src="images/milkshake.jpeg" alt="ميلك شيك أوريو">
+                <h3>ميلك شيك أوريو</h3>
+                <p>ميلك شيك كريمي ببسكويت الأوريو والشوكولاتة.</p>
+                <p class="price">16 شيكل</p>
+                <label>الكمية:</label>
+                <input type="number" class="qty" min="0" value="0" data-name="ميلك شيك أوريو" data-price="16">
+            </div>
+
+            <div class="card">
+                <img src="images/iced-coffee.jpeg" alt="قهوة مثلجة">
+                <h3>قهوة مثلجة</h3>
+                <p>قهوة باردة منعشة مع الحليب والثلج.</p>
+                <p class="price">12 شيكل</p>
+                <label>الكمية:</label>
+                <input type="number" class="qty" min="0" value="0" data-name="قهوة مثلجة" data-price="12">
+            </div>
+
+        </div>
+    </section>
+
+    <section>
+        <h2>إتمام الطلب</h2>
+
+        <form id="orderForm">
+            <label for="name">الاسم الكامل:</label>
+            <input type="text" id="name" placeholder="اكتبي اسمك" required>
+
+            <label for="phone">رقم الجوال:</label>
+            <input type="tel" id="phone" placeholder="05xxxxxxxx" required>
+
+            <label for="place">مكان التوصيل:</label>
+            <input type="text" id="place" placeholder="المدينة والحي" required>
+
+            <label for="time">وقت التوصيل:</label>
+            <input type="text" id="time" placeholder="مثال: اليوم 5 مساء">
+
+            <label for="notes">ملاحظات إضافية:</label>
+            <textarea id="notes" rows="4" placeholder="أي طلب خاص؟"></textarea>
+
+            <h3>المجموع: <span id="total">0</span> شيكل</h3>
+
+            <button type="submit">تأكيد الطلب</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>سكر زيادة، كل الحلويات بزيادة حب</p>
+        <p>© 2027 سكر زيادة - غزة</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
